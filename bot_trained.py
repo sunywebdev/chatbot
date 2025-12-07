@@ -1,5 +1,5 @@
 # bot_trained.py
-# Enhanced version that uses cleaned chat data for training
+# Education-focused chatbot with comprehensive training data
 
 from chatterbot import ChatBot
 from chatterbot.trainers import ListTrainer
@@ -7,7 +7,7 @@ from cleaner import clean_corpus
 
 CORPUS_FILE = "chat.txt"
 
-chatbot = ChatBot("Chatpot")
+chatbot = ChatBot("EduBot")
 
 trainer = ListTrainer(chatbot)
 cleaned_corpus = clean_corpus(CORPUS_FILE)
@@ -19,4 +19,4 @@ while True:
     if query in exit_conditions:
         break
     else:
-        print(f"🪴 {chatbot.get_response(query)}")
+        print(f"🎓 {chatbot.get_response(query)}")
