@@ -1,0 +1,10 @@
+# ChatterBot and core dependencies
+chatterbot==1.0.4
+pytz
+
+# Compatible versions for Python 3.8+
+sqlalchemy==1.2.19
+pyyaml
+
+# Note: After installing, run fix_sqlalchemy.py to apply compatibility patches
+# Then run setup_nltk.py to download required NLTK data
